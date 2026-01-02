@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_wuu64b6CEfCjnaWqgGbkUQ" name="Magasins" dataPackage="_wuu64r6CEfCjnaWqgGbkUQ" Server="Localhost 127.0.0.1" FilePath="C:/Users/Admin/Downloads/Etude de cas DW Fichiers Sources/Etude de cas DW/magasins_localisation (2).csv" Encoding="UTF-8" FieldSeparatorValue="&quot;;&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true" EscapeType="CSV" CsvOption="true"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_wuu64r6CEfCjnaWqgGbkUQ" name="default" dataManager="_wuu64b6CEfCjnaWqgGbkUQ">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_wuu6476CEfCjnaWqgGbkUQ" id="_oJj00L6CEfCjnaWqgGbkUQ" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_wuu65L6CEfCjnaWqgGbkUQ" label="code_magasin_nom_magasin_ville_region_pays_surface_m2_type_magasin_date_ouverture" length="93" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>
